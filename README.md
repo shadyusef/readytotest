@@ -4,6 +4,8 @@ A [Claude Code](https://claude.com/claude-code) skill that reviews user stories 
 finds gaps and ambiguities, runs a clarification loop with you until the story is **Ready**, then designs
 traceable test cases and delivers them as an **Excel (.xlsx)** file — plus a CSV ready to import into your test tool.
 
+![How /readytotest works](docs/how-it-works.png)
+
 ## How it works
 
 The skill acts as a small delivery team. You are always the **Product Owner** — it never answers business questions for you.
